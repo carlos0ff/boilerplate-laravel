@@ -7,7 +7,7 @@
     <title>Document</title>
 
     {{-- Vite --}}
-    @vite('resources/js/app.js')
+    @vite('resources/js/app.ts')
 
     {{-- Inertia Head --}}
     @inertiaHead

@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Document</title>
+    <title>Boilerplate | Laravel 13</title>
 
     {{-- Vite --}}
-    @vite('resources/js/app.ts')
+    @vite(['resources/css/app.css', 'resources/js/app.ts'])
 
     {{-- Inertia Head --}}
     @inertiaHead

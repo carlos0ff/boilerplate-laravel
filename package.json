@@ -5,11 +5,13 @@
     "scripts": {
         "build": "vite build",
         "dev": "vite",
-        "prettier:analyse": "prettier --check resources/",
-        "prettier:execute": "prettier --write resources/"
+        "lint": "eslint . --fix",
+        "prettier:analyse": "prettier --check resources/ *.ts",
+        "prettier:execute": "prettier --write resources/ *.ts"
     },
     "devDependencies": {
         "@eslint/js": "^10.0.1",
+        "@laravel/vite-plugin-wayfinder": "^0.1.11",
         "@tailwindcss/vite": "^4.0.0",
         "@vitejs/plugin-vue": "^6.1.1",
         "@vue/eslint-config-typescript": "^14.9.0",

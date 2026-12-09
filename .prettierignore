@@ -36,6 +36,9 @@ bun.lockb
 /resources/js/actions/
 /resources/js/routes/
 /resources/js/wayfinder/
+/resources/actions/
+/resources/routes/
+/resources/wayfinder/
 
 # IDE and editors
 /.idea/

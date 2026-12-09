@@ -1,7 +1,7 @@
 <script setup lang="ts">
-const age: number = 32;
+const titulo: string = "Fracassado";
 </script>
 
 <template>
-    <h1>Hello Word! {{ age }}</h1>
+    <h1 class="text-2xl font-bold">Olá, Carlos seu {{ titulo }}</h1>
 </template>

@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./.github/banner-dark.png">
-    <img src="./.github/banner.png" alt="Boilerplate: Laravel starter kit com PHP 8.5, Laravel 13, Vue 3, Inertia, Tailwind 4 e TypeScript">
+    <img src="./.github/banner.png" alt="Boilerplate Laravel construído do zero com PHP 8.5, Laravel 13, Vue 3, Inertia, Tailwind 4 e TypeScript">
   </picture>
 </p>
 

@@ -189,6 +189,11 @@ O nome passado ao `Inertia::render` é o caminho do arquivo dentro de `resources
 | `404` em uma URL | A rota não existe em `routes/web.php`. Confira com `sail artisan route:list`. |
 | `ERESOLVE` ao instalar pacotes do ESLint | O `typescript-eslint` aceita TypeScript até 6.0.x. Mantenha `typescript@~6.0.3`. |
 
+## Autor 👨‍💻
+
+| [<img src="https://avatars.githubusercontent.com/u/49466705?s=115" width="115" /><br /><sub>@carlos0ff</sub>](https://github.com/carlos0ff) |
+|:-:|
+
 ## Licença
 
 MIT.

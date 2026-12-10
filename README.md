@@ -6,12 +6,11 @@
 </p>
 
 <p align="center">
-  <img height="20" src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3Dcarlos0ff-boilerplate-laravel%26abbreviated%3Dtrue&query=%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%5Blast%28%29%5D&label=Visualiza%C3%A7%C3%B5es&style=for-the-badge&color=000000&labelColor=1f2328&logo=github" alt="Visualizações">
-  <a href="https://github.com/carlos0ff/boilerplate-laravel/stargazers"><img height="20" src="https://img.shields.io/github/stars/carlos0ff/boilerplate-laravel?style=for-the-badge&color=000000&labelColor=1f2328&label=STARS&logo=github" alt="Stars"></a>
-  <a href="https://github.com/carlos0ff/boilerplate-laravel/network/members"><img height="20" src="https://img.shields.io/github/forks/carlos0ff/boilerplate-laravel?style=for-the-badge&color=000000&labelColor=1f2328&label=FORKS&logo=git" alt="Forks"></a>
-  <a href="https://github.com/carlos0ff/boilerplate-laravel/issues"><img height="20" src="https://img.shields.io/github/issues/carlos0ff/boilerplate-laravel?style=for-the-badge&color=000000&labelColor=1f2328&label=ISSUES&logo=github" alt="Issues"></a>
-  <a href="./LICENSE"><img height="20" src="https://img.shields.io/static/v1?label=LICENSE&message=MIT&style=for-the-badge&color=000000&labelColor=1f2328&logo=opensourceinitiative" alt="Licença: MIT"></a>
-  <img height="20" src="https://img.shields.io/static/v1?label=Linguagem&message=PHP&style=for-the-badge&color=000000&labelColor=1f2328&logo=php" alt="Linguagem: PHP">
+  <a href="https://github.com/carlos0ff/boilerplate-laravel/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/boilerplate-laravel?style=for-the-badge&color=000000&labelColor=1f2328&label=STARS&logo=github" alt="Stars"></a>
+  <a href="https://github.com/carlos0ff/boilerplate-laravel/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/boilerplate-laravel?style=for-the-badge&color=000000&labelColor=1f2328&label=FORKS&logo=git" alt="Forks"></a>
+  <a href="https://github.com/carlos0ff/boilerplate-laravel/issues"><img src="https://img.shields.io/github/issues/carlos0ff/boilerplate-laravel?style=for-the-badge&color=000000&labelColor=1f2328&label=ISSUES&logo=github" alt="Issues"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/static/v1?label=LICENSE&message=MIT&style=for-the-badge&color=000000&labelColor=1f2328&logo=opensourceinitiative" alt="Licença: MIT"></a>
+  <img src="https://img.shields.io/static/v1?label=Linguagem&message=PHP&style=for-the-badge&color=000000&labelColor=1f2328&logo=php" alt="Linguagem: PHP">
 </p>
 
 # Boilerplate Laravel

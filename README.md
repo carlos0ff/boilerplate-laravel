@@ -1,29 +1,18 @@
 <p align="center">
-  <img src="./.github/boilerplate-laravel-banner.svg" width="100%" alt="Boilerplate Laravel — Uma base para projetos com Vue e Inertia">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/wordmark-dark.svg">
+    <img src="./.github/wordmark.svg" width="640" alt="Boilerplate Laravel">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/carlos0ff/boilerplate-laravel/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/boilerplate-laravel?style=for-the-badge&labelColor=1f2328&label=stars&logo=github&logoColor=white&color=e3b341" alt="stars"></a>
-  <a href="https://github.com/carlos0ff/boilerplate-laravel/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/boilerplate-laravel?style=for-the-badge&labelColor=1f2328&label=forks&logo=git&logoColor=F05032&color=2f81f7" alt="forks"></a>
-  <a href="https://github.com/carlos0ff/boilerplate-laravel/issues"><img src="https://img.shields.io/github/issues/carlos0ff/boilerplate-laravel?style=for-the-badge&labelColor=1f2328&label=issues&logo=github&logoColor=white&color=3fb950" alt="issues"></a>
+  <a href="https://github.com/carlos0ff/boilerplate-laravel/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/boilerplate-laravel?labelColor=1f2328&style=for-the-badge&color=e3b341&label=STARS&logo=github" alt="Stars"></a>
+  <a href="https://github.com/carlos0ff/boilerplate-laravel/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/boilerplate-laravel?labelColor=1f2328&style=for-the-badge&color=2f81f7&label=FORKS&logo=git" alt="Forks"></a>
+  <a href="https://github.com/carlos0ff/boilerplate-laravel/issues"><img src="https://img.shields.io/github/issues/carlos0ff/boilerplate-laravel?labelColor=1f2328&style=for-the-badge&color=3fb950&label=ISSUES&logo=github" alt="Issues"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-f0883e?style=for-the-badge&labelColor=1f2328&logo=opensourceinitiative&logoColor=42b66b" alt="Licença MIT"></a>
-  <img src="https://img.shields.io/badge/Linguagem-PHP-777BB4?style=for-the-badge&labelColor=1f2328&logo=php" alt="PHP">
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Laravel%2013-e53627?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel 13">
-  <img src="https://img.shields.io/badge/Vue%203-28765a?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue 3">
-  <img src="https://img.shields.io/badge/Inertia.js-8055ca?style=for-the-badge&logo=inertia&logoColor=white" alt="Inertia.js">
-  <img src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Tailwind%20CSS%204-126684?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS 4">
-</p>
-
-<p align="center">
-  <a href="#instalação">Instalação</a> ·
-  <a href="#primeira-página">Primeira página</a> ·
-  <a href="#verificações">Verificações</a> ·
-  <a href="#licença">Licença</a>
-</p>
+# Boilerplate Laravel
 
 O **Boilerplate Laravel** é uma base para aplicações com Laravel, Vue e TypeScript. O Inertia conecta as rotas do servidor às páginas Vue. O projeto inclui Tailwind CSS, Ziggy e Wayfinder.
 

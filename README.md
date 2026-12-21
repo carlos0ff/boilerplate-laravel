@@ -27,6 +27,8 @@
 
 O **Boilerplate Laravel** é uma base para aplicações com Laravel, Vue e TypeScript. O Inertia conecta as rotas do servidor às páginas Vue. O projeto inclui Tailwind CSS, Ziggy e Wayfinder.
 
+> **Uso de IA** — Desenvolvo o código do projeto sem IA. Usei IA para criar as imagens e editar este README.
+
 ## Instalação
 
 Para uma instalação nova, use PHP 8.4.1 ou superior com PDO SQLite, Composer, Node.js 22.12 ou superior e npm.

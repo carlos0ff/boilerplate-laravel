@@ -1,12 +1,8 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./.github/wordmark-dark.svg">
-    <img src="./.github/wordmark.svg" width="640" alt="Boilerplate Laravel">
+    <img src="./.github/wordmark.svg" width="640" alt="Boilerplate Laravel — Base para aplicações com Laravel, Vue e Inertia">
   </picture>
-</p>
-
-<p align="center">
-  Base para aplicações com Laravel, Vue, Inertia e TypeScript.
 </p>
 
 <p align="center">

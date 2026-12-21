@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="190" viewBox="0 0 1040 190" role="img" aria-label="Boilerplate Laravel">
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="227" viewBox="0 0 1040 227" role="img" aria-label="Boilerplate Laravel — Base para aplicações com Laravel, Vue e Inertia">
 <style>
 @media(prefers-reduced-motion:no-preference){
   .symbol{animation:lift 5s ease-in-out infinite}
@@ -9,4 +9,5 @@
 </style>
 <g transform="translate(35 45)" stroke-linecap="round" stroke-linejoin="round"><g class="symbol"><path d="M8 53L50 75 92 53M8 71L50 93 92 71" fill="none" stroke="#172039" stroke-width="8"/><path d="M4 30L50 6 96 30 50 54Z" fill="#d63226"/></g></g>
 <text x="158" y="123.48" font-family="Arial, Helvetica, sans-serif" font-size="89" font-weight="900" letter-spacing="-3" textLength="847" lengthAdjust="spacingAndGlyphs" fill="#172039">Boilerplate <tspan class="accent" fill="#d63226">Laravel</tspan></text>
+<text x="41" y="210" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="400" fill="#243347">Base para aplicações com Laravel, Vue e Inertia</text>
 </svg>

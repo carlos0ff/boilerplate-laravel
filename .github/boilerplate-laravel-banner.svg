@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="title">
+<title id="title">Boilerplate Laravel — Uma base para projetos com Vue e Inertia</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".28"><stop stop-color="#17152d"/><stop offset="1" stop-color="#492745"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.5" fill="#ff886c" opacity=".21"/></pattern>
+</defs>
+<style>
+.ring{opacity:0}
+@media(prefers-reduced-motion:no-preference){
+.lift{animation:float 4s ease-in-out infinite}@keyframes float{0%,70%,100%{transform:translateY(0)}30%{transform:translateY(-15px)}}
+.ring{animation:ping 4s ease-out infinite}
+@keyframes ping{0%{transform:scale(.95);opacity:1}23%,100%{transform:scale(1.78);opacity:0}}
+}
+</style>
+<rect width="1120" height="300" rx="26" fill="url(#bg)"/>
+<rect x="639" y="15" width="464" height="270" fill="url(#dots)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="51" y="150" fill="#fff" font-size="68" font-weight="bold" letter-spacing="-3" textLength="550" lengthAdjust="spacingAndGlyphs">Boilerplate <tspan fill="#ff886c">Laravel</tspan></text>
+<text x="55" y="211" font-size="26" fill="#f2f1fc">Uma base para projetos com Vue e Inertia</text>
+<g transform="translate(875 195)"><g class="lift" style="animation-delay:0.44s"><path fill="#b7bfff" stroke="#211931" stroke-width="5" stroke-linejoin="round" d="M-158 0L0-64 158 0V16L0 80-158 16Z"/><path d="M-155 1L0 64 155 1V14L0 77-155 14Z" fill="#280f39" opacity=".31"/></g></g><g transform="translate(875 141)"><g class="lift" style="animation-delay:0.22s"><path fill="#ffad6d" stroke="#211931" stroke-width="5" stroke-linejoin="round" d="M-158 0L0-64 158 0V16L0 80-158 16Z"/><path d="M-155 1L0 64 155 1V14L0 77-155 14Z" fill="#280f39" opacity=".31"/></g></g><g transform="translate(875 87)"><g class="lift" style="animation-delay:0s"><path fill="#ff674c" stroke="#211931" stroke-width="5" stroke-linejoin="round" d="M-158 0L0-64 158 0V16L0 80-158 16Z"/><path d="M-155 1L0 64 155 1V14L0 77-155 14Z" fill="#280f39" opacity=".31"/><path d="M-36-12L-64 0-36 12M36-12L64 0 36 12M14-21L-14 21" fill="none" stroke="white" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+</g>
+</svg>

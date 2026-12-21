@@ -6,6 +6,10 @@
 </p>
 
 <p align="center">
+  Base para aplicações com Laravel, Vue, Inertia e TypeScript.
+</p>
+
+<p align="center">
   <a href="https://github.com/carlos0ff/boilerplate-laravel/stargazers"><img src="https://img.shields.io/github/stars/carlos0ff/boilerplate-laravel?labelColor=1f2328&style=for-the-badge&color=e3b341&label=STARS&logo=github" alt="Stars"></a>
   <a href="https://github.com/carlos0ff/boilerplate-laravel/network/members"><img src="https://img.shields.io/github/forks/carlos0ff/boilerplate-laravel?labelColor=1f2328&style=for-the-badge&color=2f81f7&label=FORKS&logo=git" alt="Forks"></a>
   <a href="https://github.com/carlos0ff/boilerplate-laravel/issues"><img src="https://img.shields.io/github/issues/carlos0ff/boilerplate-laravel?labelColor=1f2328&style=for-the-badge&color=3fb950&label=ISSUES&logo=github" alt="Issues"></a>
